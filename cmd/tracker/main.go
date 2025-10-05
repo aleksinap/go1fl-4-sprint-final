@@ -2,10 +2,9 @@ package main
 
 import (
 	"fmt"
+	"go1fl-4-sprint-final/internal/daysteps"
+	"go1fl-4-sprint-final/internal/spentcalories"
 	"log"
-
-	"github.com/Yandex-Practicum/tracker/internal/daysteps"
-	"github.com/Yandex-Practicum/tracker/internal/spentcalories"
 )
 
 func main() {
